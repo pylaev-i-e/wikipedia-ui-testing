@@ -1,0 +1,13 @@
+{
+  "name": "ui-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "appium:driver": "APPIUM_HOME=\"$PWD/.appium\" appium driver install uiautomator2@4.2.9",
+    "appium:doctor": "APPIUM_HOME=\"$PWD/.appium\" appium driver doctor uiautomator2",
+    "appium:start": "APPIUM_HOME=\"$PWD/.appium\" appium --address 127.0.0.1 --port 4723"
+  },
+  "devDependencies": {
+    "appium": "2.19.0"
+  }
+}
